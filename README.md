@@ -1,56 +1,35 @@
-# 🚀 C언어 학습 디렉토리
+# C 프로그래밍 실습
 
-C 프로그래밍 입문부터 심화까지 단계적으로 학습하는 공간입니다.
+변수와 입출력부터 연결 리스트와 스택까지 주제별로 C 예제를 모았습니다. [첫 번째 프로그램](01_basics/hello_world/hello.c)을 실행한 뒤 아래 표에서 공부할 주제를 고르세요.
 
-## 📁 디렉토리 구조
+## 첫 예제 실행
 
-```
-C_programing/
-├── 01_basics/          # C 기초 문법
-├── 02_control_flow/    # 제어문 (조건문, 반복문)
-├── 03_functions/       # 함수
-├── 04_arrays/          # 배열
-├── 05_strings/         # 문자열
-├── 06_pointers/        # 포인터
-├── 07_structs/         # 구조체
-├── 08_memory/          # 동적 메모리 관리
-├── 09_file_io/         # 파일 입출력
-├── 10_advanced/        # 심화 (자료구조, 알고리즘)
-├── exercises/          # 연습 문제
-│   ├── easy/
-│   ├── medium/
-│   └── hard/
-└── projects/           # 미니 프로젝트
-```
-
-## 🛠️ 컴파일 & 실행 방법
+GCC 또는 Clang이 설치된 macOS와 Linux 환경에서 저장소 최상위 폴더로 이동한 뒤 실행합니다. Clang을 사용한다면 `gcc`를 `clang`으로 바꾸세요.
 
 ```bash
-# 기본 컴파일
-gcc -o output filename.c
-
-# 경고 포함 컴파일 (권장)
-gcc -Wall -Wextra -o output filename.c
-
-# 실행
-./output
+gcc -Wall -Wextra -std=c17 01_basics/hello_world/hello.c -o hello
+./hello
 ```
 
-## 📚 학습 순서
+터미널에 `Hello, World!`가 출력됩니다. 다른 예제는 명령의 소스 경로와 출력 파일 이름을 바꿔 한 번에 하나씩 컴파일합니다.
 
-1. **01_basics** → 변수, 자료형, 연산자, 입출력
-2. **02_control_flow** → if/else, switch, for/while 반복문
-3. **03_functions** → 함수 정의, 재귀, 스코프
-4. **04_arrays** → 1차원/2차원 배열, 정렬
-5. **05_strings** → 문자열 처리, 표준 라이브러리
-6. **06_pointers** → 포인터 핵심 개념
-7. **07_structs** → 구조체, typedef
-8. **08_memory** → malloc/free, 동적 할당
-9. **09_file_io** → 파일 읽기/쓰기
-10. **10_advanced** → 링크드 리스트, 스택, 큐
+## 학습 순서
 
-## 💡 팁
+| 폴더 | 주제 | 예제 코드 |
+| --- | --- | --- |
+| [01_basics](01_basics/) | 변수, 자료형, 연산자와 입출력 | [data_types.c](01_basics/data_types/data_types.c) · [hello.c](01_basics/hello_world/hello.c) · [input_output.c](01_basics/input_output/input_output.c) · [operators.c](01_basics/operators/operators.c) · [variables.c](01_basics/variables/variables.c) |
+| [02_control_flow](02_control_flow/) | 조건문과 반복문 | [break_continue.c](02_control_flow/break_continue/break_continue.c) · [if_else.c](02_control_flow/if_else/if_else.c) · [loops.c](02_control_flow/loops/loops.c) · [switch_ex.c](02_control_flow/switch/switch_ex.c) |
+| [03_functions](03_functions/) | 함수 정의와 재귀 | [functions.c](03_functions/basic_functions/functions.c) · [recursion.c](03_functions/recursion/recursion.c) |
+| [04_arrays](04_arrays/) | 1차원·2차원 배열과 정렬 | [array_1d.c](04_arrays/1d_array/array_1d.c) · [array_2d.c](04_arrays/2d_array/array_2d.c) · [sorting.c](04_arrays/array_sorting/sorting.c) |
+| [05_strings](05_strings/) | 문자열 기초 | [string_basics.c](05_strings/string_basics/string_basics.c) |
+| [06_pointers](06_pointers/) | 포인터 기초 | [pointer_basics.c](06_pointers/pointer_basics/pointer_basics.c) |
+| [07_structs](07_structs/) | 구조체 기초 | [struct_basics.c](07_structs/struct_basics/struct_basics.c) |
+| [08_memory](08_memory/) | 동적 메모리 할당과 해제 | [dynamic_alloc.c](08_memory/dynamic_alloc/dynamic_alloc.c) |
+| [09_file_io](09_file_io/) | 파일 입출력 | [file_io.c](09_file_io/file_read/file_io.c) |
+| [10_advanced](10_advanced/) | 연결 리스트와 스택 | [linked_list.c](10_advanced/linked_list/linked_list.c) · [stack.c](10_advanced/stack/stack.c) |
 
-- 각 폴더의 `README.md`에서 해당 주제 설명과 연습 문제를 확인하세요.
-- 코드를 직접 작성하고 수정해보는 것이 가장 중요합니다!
-- 컴파일 에러를 무서워하지 마세요. 에러 메시지를 읽는 것도 공부입니다.
+## 연습 문제
+
+- **기초** · [짝수와 홀수](exercises/easy/ex1_even_odd.c), [합계](exercises/easy/ex2_sum.c)
+- **중급** · [소수 판별](exercises/medium/ex_prime.c), [역순 처리](exercises/medium/ex_reverse.c)
+- **심화** · [성적 관리](exercises/hard/ex_grade_manager.c)
